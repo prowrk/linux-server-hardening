@@ -1,0 +1,17 @@
+# Private system audit reports
+reports/*.txt
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local environment files
+.env
+.env.*
+/backups/
